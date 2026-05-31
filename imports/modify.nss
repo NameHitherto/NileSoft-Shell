@@ -32,3 +32,7 @@ modify(mode=mode.multiple
 		id.print
 	)
 	pos=1 menu=title.more_options)
+
+modify(mode=mode.multiple
+	find='cast to device|restore previous versions|include in library|scan with*|print|edit with photos'
+	pos=1 menu=title.more_options)

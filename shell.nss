@@ -12,6 +12,7 @@ import 'imports/theme.nss'
 import 'imports/images.nss'
 
 import 'imports/modify.nss'
+import 'imports/cleanup.nss'
 
 menu(mode="multiple" title="Pin/Unpin" image=icon.pin)
 {
